@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codeforces Solutions - Alexey Butyrev</title>
+  <style>
+    * { box-sizing: border-box; }
+    
+    :root {
+      --bg-main: #0d1117;
+      --bg-card: #161b22;
+      --bg-header: #21262d;
+      --border: #30363d;
+      --text: #c9d1d9;
+      --text-muted: #8b949e;
+      --accent: #1f8ae6;
+      --link: #1f8ae6;
+      --codeforces: #1f8ae6;
+    }
+    
+    [data-theme="light"] {
+      --bg-main: #f6f8fa;
+      --bg-card: #ffffff;
+      --bg-header: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --text-muted: #656d76;
+      --accent: #1f8ae6;
+      --link: #1f8ae6;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px;
+      background: var(--bg-main);
+      color: var(--text);
+      transition: background 0.3s, color 0.3s;
+    }
+    
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 5px;
+    }
+    h1 { color: var(--codeforces); margin: 0; }
+    .subtitle { color: var(--text-muted); margin-bottom: 20px; }
+    
+    .theme-toggle {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .theme-toggle:hover { background: var(--border); }
+    
+    .stats { 
+      display: flex; 
+      gap: 15px; 
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 20px;
+      text-align: center;
+      min-width: 100px;
+    }
+    .stat-card .number { font-size: 1.8em; font-weight: bold; color: var(--accent); }
+    .stat-card .label { color: var(--text-muted); font-size: 0.85em; }
+    .stat-card .progress-container {
+      margin-top: 8px;
+      height: 4px;
+      background: var(--border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .stat-card .progress-bar {
+      height: 100%;
+      border-radius: 2px;
+      transition: width 0.3s ease;
+    }
+    .stat-card .progress-1 { background: #76c950; }
+    .stat-card .progress-2 { background: #77dd77; }
+    .stat-card .progress-3 { background: #ffb347; }
+    .stat-card .progress-4 { background: #ff6b6b; }
+    .stat-card .progress-5 { background: #a855f7; }
+    .stat-card .progress-total { background: var(--accent); }
+    
+    .filters {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-group label { font-weight: 500; font-size: 14px; }
+    select, input[type="text"] {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      min-width: 120px;
+    }
+    input[type="text"] { min-width: 180px; }
+    select:focus, input:focus { outline: none; border-color: var(--accent); }
+    
+    .actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    button {
+      background: var(--bg-header);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    button:hover { background: var(--border); }
+    button.primary { background: var(--codeforces); border-color: var(--codeforces); color: #fff; }
+    button.primary:hover { opacity: 0.9; }
+    
+    .showing { color: var(--text-muted); margin-left: auto; }
+    
+    .table-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    
+    .scroll-container {
+      height: calc(100vh - 400px);
+      min-height: 400px;
+      max-height: 600px;
+      overflow-y: auto;
+    }
+    .scroll-container::-webkit-scrollbar { width: 8px; }
+    .scroll-container::-webkit-scrollbar-track { background: var(--bg-card); }
+    .scroll-container::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    thead {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    th {
+      background: var(--bg-header);
+      padding: 12px 15px;
+      text-align: left;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+    }
+    th:hover { background: var(--border); }
+    th.sortable::after { content: ' ⇅'; opacity: 0.5; }
+    th.sort-asc::after { content: ' ↑'; opacity: 1; }
+    th.sort-desc::after { content: ' ↓'; opacity: 1; }
+    
+    td {
+      padding: 10px 15px;
+      border-bottom: 1px solid var(--border);
+    }
+    tr:hover { background: var(--bg-header); }
+    
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    
+    .rating-1 { color: #76c950; font-weight: 500; }
+    .rating-2 { color: #77dd77; font-weight: 500; }
+    .rating-3 { color: #ffb347; font-weight: 500; }
+    .rating-4 { color: #ff6b6b; font-weight: 500; }
+    .rating-5 { color: #a855f7; font-weight: 500; }
+    .rating-0 { color: var(--text-muted); }
+    
+    .topic-tag {
+      display: inline-block;
+      background: var(--bg-header);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2px 8px;
+      margin: 1px;
+      font-size: 11px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .topic-tag:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    
+    .links { display: flex; gap: 8px; }
+    .links a {
+      font-size: 16px;
+      opacity: 0.7;
+      cursor: pointer;
+    }
+    .links a:hover { opacity: 1; }
+    
+    #pagination {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    #pagination button {
+      min-width: 40px;
+      padding: 6px 12px;
+    }
+    #pagination button.active { 
+      background: var(--accent); 
+      color: #fff; 
+      border-color: var(--accent);
+    }
+    
+    .footer {
+      margin-top: 40px;
+      text-align: center;
+      color: var(--text-muted);
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .footer a { color: var(--link); }
+    .footer .links { justify-content: center; margin-bottom: 10px; }
+    
+    @media (max-width: 768px) {
+      .filters { flex-direction: column; align-items: stretch; }
+      .filter-group { width: 100%; }
+      select, input[type="text"] { width: 100%; min-width: auto; }
+      th, td { padding: 8px 10px; font-size: 13px; }
+      th:nth-child(5), td:nth-child(5) { display: none; }
+      .topic-tag:nth-child(n+3) { display: none; }
+    }
+    
+    @media (max-width: 480px) {
+      .header-row { flex-direction: column; gap: 10px; }
+      .stats { justify-content: center; }
+      .stat-card { min-width: 80px; padding: 10px 15px; }
+      .stat-card .number { font-size: 1.4em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header-row">
+    <div>
+      <h1>🎯 Codeforces Solutions</h1>
+      <p class="subtitle">My solutions on Codeforces</p>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" title="Toggle light/dark mode">🌓</button>
+  </div>
+  
+  <div class="stats">
+    <div class="stat-card">
+      <div class="number" id="total-problems">0</div>
+      <div class="label">Showing</div>
+      <div class="progress-container"><div class="progress-bar progress-total" id="progress-total"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="number" id="rating-800">0</div>
+      <div class="label">800-1199</div>
+      <div class="progress-container"><div class="progress-bar progress-1" id="progress-1"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="number" id="rating-1200">0</div>
+      <div class="label">1200-1599</div>
+      <div class="progress-container"><div class="progress-bar progress-2" id="progress-2"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="number" id="rating-1600">0</div>
+      <div class="label">1600-1999</div>
+      <div class="progress-container"><div class="progress-bar progress-3" id="progress-3"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="number" id="rating-2000">0</div>
+      <div class="label">2000+</div>
+      <div class="progress-container"><div class="progress-bar progress-4" id="progress-4"></div></div>
+    </div>
+  </div>
+  
+  <div class="filters">
+    <div class="filter-group">
+      <label>🔍</label>
+      <input type="text" id="search" placeholder="Search problems...">
+    </div>
+    
+    <div class="filter-group">
+      <label>Rating:</label>
+      <select id="rating-filter">
+        <option value="">All</option>
+        <option value="800">800-1199</option>
+        <option value="1200">1200-1599</option>
+        <option value="1600">1600-1999</option>
+        <option value="2000">2000+</option>
+      </select>
+    </div>
+    
+    <div class="filter-group">
+      <label>Tag:</label>
+      <select id="tag-filter">
+        <option value="">All Tags</option>
+      </select>
+    </div>
+  </div>
+  
+  <div class="actions">
+    <button class="primary" id="random-btn">🎲 Random Problem</button>
+    <div class="showing" id="showing">Showing 0 of 0</div>
+  </div>
+  
+  <div class="table-container">
+    <div class="scroll-container" id="scroll-container">
+      <table>
+        <thead>
+          <tr>
+            <th class="sortable" data-sort="id">Problem</th>
+            <th class="sortable" data-sort="rating">Rating</th>
+            <th>Tags</th>
+            <th>Links</th>
+          </tr>
+        </thead>
+        <tbody id="problems-table"></tbody>
+      </table>
+    </div>
+  </div>
+  
+  <div id="pagination"></div>
+  
+  <div class="footer">
+    <div class="links">
+      <a href="https://codeforces.com/profile/abutyrev">🎯 Codeforces</a>
+      <a href="https://alexeybutyrev.github.io/">🌐 Website</a>
+      <a href="https://github.com/alexeybutyrev/codeforces-solutions">💻 GitHub</a>
+    </div>
+    <p>Made with ❤️ by Alexey Butyrev</p>
+  </div>
+
+  <script>
+    let problems = [];
+    let filtered = [];
+    let page = 1;
+    const perPage = 50;
+    let sortField = 'id';
+    let sortDir = 'asc';
+    
+    fetch('problems.json')
+      .then(r => r.json())
+      .then(data => {
+        problems = data;
+        filtered = [...data];
+        
+        // Get all unique tags
+        const tags = new Set();
+        problems.forEach(p => p.tags.forEach(t => tags.add(t)));
+        const tagSelect = document.getElementById('tag-filter');
+        [...tags].sort().forEach(t => {
+          const opt = document.createElement('option');
+          opt.value = t;
+          opt.textContent = t;
+          tagSelect.appendChild(opt);
+        });
+        
+        updateStats();
+        sortProblems();
+        render();
+      });
+    
+    function getRatingClass(rating) {
+      if (rating >= 2000) return 'rating-5';
+      if (rating >= 1600) return 'rating-4';
+      if (rating >= 1200) return 'rating-3';
+      if (rating >= 800) return 'rating-2';
+      return 'rating-1';
+    }
+    
+    function updateStats() {
+      const total = filtered.length;
+      const r800 = filtered.filter(p => p.rating >= 800 && p.rating < 1200).length;
+      const r1200 = filtered.filter(p => p.rating >= 1200 && p.rating < 1600).length;
+      const r1600 = filtered.filter(p => p.rating >= 1600 && p.rating < 2000).length;
+      const r2000 = filtered.filter(p => p.rating >= 2000).length;
+      const totalAll = problems.length;
+      
+      document.getElementById('total-problems').textContent = total;
+      document.getElementById('rating-800').textContent = r800;
+      document.getElementById('rating-1200').textContent = r1200;
+      document.getElementById('rating-1600').textContent = r1600;
+      document.getElementById('rating-2000').textContent = r2000;
+      
+      document.getElementById('progress-total').style.width = `${(total / totalAll) * 100}%`;
+      document.getElementById('progress-1').style.width = total ? `${(r800 / total) * 100}%` : '0%';
+      document.getElementById('progress-2').style.width = total ? `${(r1200 / total) * 100}%` : '0%';
+      document.getElementById('progress-3').style.width = total ? `${(r1600 / total) * 100}%` : '0%';
+      document.getElementById('progress-4').style.width = total ? `${(r2000 / total) * 100}%` : '0%';
+    }
+    
+    function filter() {
+      const search = document.getElementById('search').value.toLowerCase();
+      const rating = document.getElementById('rating-filter').value;
+      const tag = document.getElementById('tag-filter').value;
+      
+      filtered = problems.filter(p => {
+        if (search && !p.name.toLowerCase().includes(search) && !`${p.contestId}${p.index}`.toLowerCase().includes(search)) return false;
+        if (rating === '800' && (p.rating < 800 || p.rating >= 1200)) return false;
+        if (rating === '1200' && (p.rating < 1200 || p.rating >= 1600)) return false;
+        if (rating === '1600' && (p.rating < 1600 || p.rating >= 2000)) return false;
+        if (rating === '2000' && p.rating < 2000) return false;
+        if (tag && !p.tags.includes(tag)) return false;
+        return true;
+      });
+      
+      page = 1;
+      sortProblems();
+      updateStats();
+      render();
+    }
+    
+    function sortProblems() {
+      filtered.sort((a, b) => {
+        let cmp = 0;
+        if (sortField === 'id') {
+          cmp = (a.contestId * 100 + a.index.charCodeAt(0)) - (b.contestId * 100 + b.index.charCodeAt(0));
+        } else if (sortField === 'rating') {
+          cmp = (a.rating || 0) - (b.rating || 0);
+        }
+        return sortDir === 'asc' ? cmp : -cmp;
+      });
+    }
+    
+    function render() {
+      const tbody = document.getElementById('problems-table');
+      const start = (page - 1) * perPage;
+      const end = Math.min(start + perPage, filtered.length);
+      const pageData = filtered.slice(start, end);
+      
+      tbody.innerHTML = pageData.map(p => {
+        const ghUrl = `https://github.com/alexeybutyrev/codeforces-solutions/tree/master/solutions/${encodeURIComponent(p.folderName)}`;
+        const problemUrl = p.url;
+        const submissionUrl = p.submissionUrl;
+        
+        return `
+          <tr>
+            <td><a href="${ghUrl}" target="_blank">${p.contestId}${p.index}. ${escapeHtml(p.name)}</a></td>
+            <td class="${getRatingClass(p.rating)}">${p.rating || 'Unrated'}</td>
+            <td>${p.tags.slice(0, 3).map(t => `<span class="topic-tag" onclick="filterByTag('${escapeHtml(t)}')">${escapeHtml(t)}</span>`).join('')}${p.tags.length > 3 ? `<span class="topic-tag">+${p.tags.length - 3}</span>` : ''}</td>
+            <td class="links">
+              <a href="${ghUrl}" target="_blank" title="View solution">📝</a>
+              <a href="${problemUrl}" target="_blank" title="Problem page">🔗</a>
+              <a href="${submissionUrl}" target="_blank" title="Submission">✅</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+      
+      document.getElementById('showing').textContent = `Showing ${start + 1}-${end} of ${filtered.length}`;
+      
+      document.querySelectorAll('th.sortable').forEach(th => {
+        th.classList.remove('sort-asc', 'sort-desc');
+        if (th.dataset.sort === sortField) {
+          th.classList.add(sortDir === 'asc' ? 'sort-asc' : 'sort-desc');
+        }
+      });
+      
+      renderPagination();
+    }
+    
+    function renderPagination() {
+      const totalPages = Math.ceil(filtered.length / perPage);
+      const pagination = document.getElementById('pagination');
+      pagination.innerHTML = '';
+      
+      if (totalPages <= 1) return;
+      
+      if (page > 1) {
+        pagination.appendChild(createPageBtn('«', () => { page = 1; render(); }));
+        pagination.appendChild(createPageBtn('‹', () => { page--; render(); }));
+      }
+      
+      const range = 2;
+      let startPage = Math.max(1, page - range);
+      let endPage = Math.min(totalPages, page + range);
+      
+      if (startPage > 1) pagination.appendChild(document.createTextNode('...'));
+      
+      for (let i = startPage; i <= endPage; i++) {
+        const btn = createPageBtn(i, () => { page = i; render(); });
+        if (i === page) btn.classList.add('active');
+        pagination.appendChild(btn);
+      }
+      
+      if (endPage < totalPages) pagination.appendChild(document.createTextNode('...'));
+      
+      if (page < totalPages) {
+        pagination.appendChild(createPageBtn('›', () => { page++; render(); }));
+        pagination.appendChild(createPageBtn('»', () => { page = totalPages; render(); }));
+      }
+    }
+    
+    function createPageBtn(text, onclick) {
+      const btn = document.createElement('button');
+      btn.textContent = text;
+      btn.onclick = onclick;
+      return btn;
+    }
+    
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+    
+    function randomProblem() {
+      if (filtered.length === 0) return;
+      const p = filtered[Math.floor(Math.random() * filtered.length)];
+      window.open(`https://github.com/alexeybutyrev/codeforces-solutions/tree/master/solutions/${encodeURIComponent(p.folderName)}`, '_blank');
+    }
+    
+    function filterByTag(tag) {
+      document.getElementById('tag-filter').value = tag;
+      filter();
+      document.getElementById('scroll-container').scrollTop = 0;
+    }
+    
+    document.getElementById('search').addEventListener('input', filter);
+    document.getElementById('rating-filter').addEventListener('change', filter);
+    document.getElementById('tag-filter').addEventListener('change', filter);
+    document.getElementById('random-btn').addEventListener('click', randomProblem);
+    
+    document.querySelectorAll('th.sortable').forEach(th => {
+      th.addEventListener('click', () => {
+        const field = th.dataset.sort;
+        if (sortField === field) {
+          sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+        } else {
+          sortField = field;
+          sortDir = 'asc';
+        }
+        sortProblems();
+        render();
+      });
+    });
+    
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'r' && !e.ctrlKey && !e.metaKey && document.activeElement.tagName !== 'INPUT') {
+        randomProblem();
+      }
+    });
+    
+    // Theme toggle
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme');
+      const newTheme = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+    });
+  </script>
+</body>
+</html>

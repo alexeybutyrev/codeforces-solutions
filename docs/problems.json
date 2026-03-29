@@ -1,0 +1,1097 @@
+[
+  {
+    "contestId": 2197,
+    "index": "C",
+    "name": "Game with a Fraction",
+    "rating": 1200,
+    "tags": [
+      "games",
+      "greedy",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2197-C-Game-with-a-Fraction",
+    "url": "https://codeforces.com/contest/2197/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/2197/submission/362551566",
+    "submissionId": 362551566,
+    "time": 140,
+    "memory": 5529600
+  },
+  {
+    "contestId": 2197,
+    "index": "B",
+    "name": "Array and Permutation",
+    "rating": 1100,
+    "tags": [
+      "implementation",
+      "schedules",
+      "sortings",
+      "two pointers"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2197-B-Array-and-Permutation",
+    "url": "https://codeforces.com/contest/2197/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/2197/submission/362550165",
+    "submissionId": 362550165,
+    "time": 203,
+    "memory": 22220800
+  },
+  {
+    "contestId": 2197,
+    "index": "A",
+    "name": "Friendly Numbers",
+    "rating": 800,
+    "tags": [
+      "binary search",
+      "brute force",
+      "expression parsing",
+      "math",
+      "schedules"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2197-A-Friendly-Numbers",
+    "url": "https://codeforces.com/contest/2197/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/2197/submission/362549292",
+    "submissionId": 362549292,
+    "time": 156,
+    "memory": 5120000
+  },
+  {
+    "contestId": 2193,
+    "index": "D",
+    "name": "Monster Game",
+    "rating": 1100,
+    "tags": [
+      "binary search",
+      "sortings",
+      "two pointers"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2193-D-Monster-Game",
+    "url": "https://codeforces.com/contest/2193/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/2193/submission/359920553",
+    "submissionId": 359920553,
+    "time": 250,
+    "memory": 28979200
+  },
+  {
+    "contestId": 2193,
+    "index": "C",
+    "name": "Replace and Sum",
+    "rating": 1000,
+    "tags": [
+      "data structures",
+      "greedy"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2193-C-Replace-and-Sum",
+    "url": "https://codeforces.com/contest/2193/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/2193/submission/359793909",
+    "submissionId": 359793909,
+    "time": 531,
+    "memory": 26726400
+  },
+  {
+    "contestId": 2193,
+    "index": "B",
+    "name": "Reverse a Permutation",
+    "rating": 800,
+    "tags": [
+      "greedy"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2193-B-Reverse-a-Permutation",
+    "url": "https://codeforces.com/contest/2193/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/2193/submission/359776394",
+    "submissionId": 359776394,
+    "time": 312,
+    "memory": 23449600
+  },
+  {
+    "contestId": 2193,
+    "index": "A",
+    "name": "DBMB and the Array",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2193-A-DBMB-and-the-Array",
+    "url": "https://codeforces.com/contest/2193/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/2193/submission/359740892",
+    "submissionId": 359740892,
+    "time": 140,
+    "memory": 3686400
+  },
+  {
+    "contestId": 2184,
+    "index": "D",
+    "name": "Unfair Game",
+    "rating": 1600,
+    "tags": [
+      "combinatorics",
+      "dp",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2184-D-Unfair-Game",
+    "url": "https://codeforces.com/contest/2184/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/2184/submission/359485943",
+    "submissionId": 359485943,
+    "time": 156,
+    "memory": 6758400
+  },
+  {
+    "contestId": 2184,
+    "index": "C",
+    "name": "Huge Pile",
+    "rating": 1100,
+    "tags": [
+      "binary search",
+      "dfs and similar",
+      "dp",
+      "graphs",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2184-C-Huge-Pile",
+    "url": "https://codeforces.com/contest/2184/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/2184/submission/359279456",
+    "submissionId": 359279456,
+    "time": 359,
+    "memory": 10547200
+  },
+  {
+    "contestId": 2184,
+    "index": "B",
+    "name": "Hourglass",
+    "rating": 1100,
+    "tags": [
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2184-B-Hourglass",
+    "url": "https://codeforces.com/contest/2184/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/2184/submission/359279182",
+    "submissionId": 359279182,
+    "time": 109,
+    "memory": 5427200
+  },
+  {
+    "contestId": 2184,
+    "index": "A",
+    "name": "Social Experiment",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2184-A-Social-Experiment",
+    "url": "https://codeforces.com/contest/2184/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/2184/submission/359278340",
+    "submissionId": 359278340,
+    "time": 93,
+    "memory": 3686400
+  },
+  {
+    "contestId": 2185,
+    "index": "C",
+    "name": "Shifted MEX",
+    "rating": 900,
+    "tags": [
+      "implementation",
+      "sortings"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2185-C-Shifted-MEX",
+    "url": "https://codeforces.com/contest/2185/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/2185/submission/358661648",
+    "submissionId": 358661648,
+    "time": 109,
+    "memory": 2867200
+  },
+  {
+    "contestId": 2185,
+    "index": "B",
+    "name": "Prefix Max",
+    "rating": 800,
+    "tags": [
+      "greedy"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2185-B-Prefix-Max",
+    "url": "https://codeforces.com/contest/2185/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/2185/submission/358499388",
+    "submissionId": 358499388,
+    "time": 93,
+    "memory": 2150400
+  },
+  {
+    "contestId": 2185,
+    "index": "A",
+    "name": "Perfect Root",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "2185-A-Perfect-Root",
+    "url": "https://codeforces.com/contest/2185/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/2185/submission/358487631",
+    "submissionId": 358487631,
+    "time": 46,
+    "memory": 716800
+  },
+  {
+    "contestId": 1907,
+    "index": "B",
+    "name": "YetnotherrokenKeoard",
+    "rating": 1000,
+    "tags": [
+      "data structures",
+      "implementation",
+      "strings"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1907-B-YetnotherrokenKeoard",
+    "url": "https://codeforces.com/contest/1907/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1907/submission/235886519",
+    "submissionId": 235886519,
+    "time": 343,
+    "memory": 87347200
+  },
+  {
+    "contestId": 1907,
+    "index": "A",
+    "name": "Rook",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1907-A-Rook",
+    "url": "https://codeforces.com/contest/1907/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1907/submission/235865668",
+    "submissionId": 235865668,
+    "time": 93,
+    "memory": 4198400
+  },
+  {
+    "contestId": 1895,
+    "index": "B",
+    "name": "Points and Minimum Distance",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math",
+      "sortings"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1895-B-Points-and-Minimum-Distance",
+    "url": "https://codeforces.com/contest/1895/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1895/submission/231347428",
+    "submissionId": 231347428,
+    "time": 124,
+    "memory": 6041600
+  },
+  {
+    "contestId": 1895,
+    "index": "A",
+    "name": "Treasure Chest",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1895-A-Treasure-Chest",
+    "url": "https://codeforces.com/contest/1895/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1895/submission/231155344",
+    "submissionId": 231155344,
+    "time": 77,
+    "memory": 614400
+  },
+  {
+    "contestId": 1882,
+    "index": "A",
+    "name": "Increasing Sequence",
+    "rating": 800,
+    "tags": [
+      "greedy"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1882-A-Increasing-Sequence",
+    "url": "https://codeforces.com/contest/1882/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1882/submission/225101278",
+    "submissionId": 225101278,
+    "time": 93,
+    "memory": 2560000
+  },
+  {
+    "contestId": 1873,
+    "index": "E",
+    "name": "Building an Aquarium",
+    "rating": 1100,
+    "tags": [
+      "binary search",
+      "sortings"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1873-E-Building-an-Aquarium",
+    "url": "https://codeforces.com/contest/1873/problem/E",
+    "submissionUrl": "https://codeforces.com/contest/1873/submission/224411936",
+    "submissionId": 224411936,
+    "time": 467,
+    "memory": 17715200
+  },
+  {
+    "contestId": 1873,
+    "index": "D",
+    "name": "1D Eraser",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "two pointers"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1873-D-1D-Eraser",
+    "url": "https://codeforces.com/contest/1873/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/1873/submission/224382312",
+    "submissionId": 224382312,
+    "time": 140,
+    "memory": 7782400
+  },
+  {
+    "contestId": 1873,
+    "index": "C",
+    "name": "Target Practice",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1873-C-Target-Practice",
+    "url": "https://codeforces.com/contest/1873/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1873/submission/224371624",
+    "submissionId": 224371624,
+    "time": 280,
+    "memory": 9932800
+  },
+  {
+    "contestId": 1873,
+    "index": "B",
+    "name": "Good Kid",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1873-B-Good-Kid",
+    "url": "https://codeforces.com/contest/1873/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1873/submission/224342641",
+    "submissionId": 224342641,
+    "time": 451,
+    "memory": 10649600
+  },
+  {
+    "contestId": 1873,
+    "index": "A",
+    "name": "Short Sort",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1873-A-Short-Sort",
+    "url": "https://codeforces.com/contest/1873/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1873/submission/224320654",
+    "submissionId": 224320654,
+    "time": 77,
+    "memory": 102400
+  },
+  {
+    "contestId": 1867,
+    "index": "A",
+    "name": "green_gold_dog, array and permutation",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "sortings"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1867-A-green-gold-dog-array-and-permutation",
+    "url": "https://codeforces.com/contest/1867/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1867/submission/222922501",
+    "submissionId": 222922501,
+    "time": 405,
+    "memory": 48640000
+  },
+  {
+    "contestId": 1829,
+    "index": "F",
+    "name": "Forever Winter",
+    "rating": 1300,
+    "tags": [
+      "dfs and similar",
+      "graphs",
+      "math"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1829-F-Forever-Winter",
+    "url": "https://codeforces.com/contest/1829/problem/F",
+    "submissionUrl": "https://codeforces.com/contest/1829/submission/204834296",
+    "submissionId": 204834296,
+    "time": 1356,
+    "memory": 11366400
+  },
+  {
+    "contestId": 1829,
+    "index": "D",
+    "name": "Gold Rush",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "dfs and similar",
+      "dp",
+      "implementation"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1829-D-Gold-Rush",
+    "url": "https://codeforces.com/contest/1829/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/1829/submission/204806088",
+    "submissionId": 204806088,
+    "time": 764,
+    "memory": 10547200
+  },
+  {
+    "contestId": 1829,
+    "index": "C",
+    "name": "Mr. Perfectly Fine",
+    "rating": 800,
+    "tags": [
+      "bitmasks",
+      "greedy",
+      "implementation"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1829-C-Mr-Perfectly-Fine",
+    "url": "https://codeforces.com/contest/1829/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1829/submission/204785478",
+    "submissionId": 204785478,
+    "time": 1232,
+    "memory": 10854400
+  },
+  {
+    "contestId": 1829,
+    "index": "B",
+    "name": "Blank Space",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1829-B-Blank-Space",
+    "url": "https://codeforces.com/contest/1829/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1829/submission/204772575",
+    "submissionId": 204772575,
+    "time": 187,
+    "memory": 9830400
+  },
+  {
+    "contestId": 1829,
+    "index": "A",
+    "name": "Love Story",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "language": "PyPy 3-64",
+    "folderName": "1829-A-Love-Story",
+    "url": "https://codeforces.com/contest/1829/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1829/submission/204763170",
+    "submissionId": 204763170,
+    "time": 109,
+    "memory": 5529600
+  },
+  {
+    "contestId": 1826,
+    "index": "A",
+    "name": "Trust Nobody",
+    "rating": 1200,
+    "tags": [
+      "brute force",
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1826-A-Trust-Nobody",
+    "url": "https://codeforces.com/contest/1826/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1826/submission/204588180",
+    "submissionId": 204588180,
+    "time": 202,
+    "memory": 6348800
+  },
+  {
+    "contestId": 1729,
+    "index": "B",
+    "name": "Decode String",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "strings"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1729-B-Decode-String",
+    "url": "https://codeforces.com/contest/1729/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1729/submission/171859568",
+    "submissionId": 171859568,
+    "time": 436,
+    "memory": 6758400
+  },
+  {
+    "contestId": 1729,
+    "index": "A",
+    "name": "Two Elevators",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1729-A-Two-Elevators",
+    "url": "https://codeforces.com/contest/1729/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1729/submission/171838541",
+    "submissionId": 171838541,
+    "time": 311,
+    "memory": 7270400
+  },
+  {
+    "contestId": 1726,
+    "index": "C",
+    "name": "Jatayu's Balanced Bracket Sequence",
+    "rating": 1300,
+    "tags": [
+      "data structures",
+      "dsu",
+      "graphs",
+      "greedy"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1726-C-Jatayu-s-Balanced-Bracket-Sequence",
+    "url": "https://codeforces.com/contest/1726/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1726/submission/171558234",
+    "submissionId": 171558234,
+    "time": 1855,
+    "memory": 27033600
+  },
+  {
+    "contestId": 1726,
+    "index": "A",
+    "name": "Mainak and Array",
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1726-A-Mainak-and-Array",
+    "url": "https://codeforces.com/contest/1726/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1726/submission/171088770",
+    "submissionId": 171088770,
+    "time": 93,
+    "memory": 2150400
+  },
+  {
+    "contestId": 1717,
+    "index": "A",
+    "name": "Madoka and Strange Thoughts",
+    "rating": 800,
+    "tags": [
+      "math",
+      "number theory"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1717-A-Madoka-and-Strange-Thoughts",
+    "url": "https://codeforces.com/contest/1717/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1717/submission/170601269",
+    "submissionId": 170601269,
+    "time": 280,
+    "memory": 5222400
+  },
+  {
+    "contestId": 1720,
+    "index": "A",
+    "name": "Burenka Plays with Fractions",
+    "rating": 900,
+    "tags": [
+      "math",
+      "number theory"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1720-A-Burenka-Plays-with-Fractions",
+    "url": "https://codeforces.com/contest/1720/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1720/submission/168814940",
+    "submissionId": 168814940,
+    "time": 343,
+    "memory": 9113600
+  },
+  {
+    "contestId": 1719,
+    "index": "A",
+    "name": "Chip Game",
+    "rating": 800,
+    "tags": [
+      "games",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1719-A-Chip-Game",
+    "url": "https://codeforces.com/contest/1719/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1719/submission/168589551",
+    "submissionId": 168589551,
+    "time": 296,
+    "memory": 7475200
+  },
+  {
+    "contestId": 1712,
+    "index": "A",
+    "name": "Wonderful Permutation",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1712-A-Wonderful-Permutation",
+    "url": "https://codeforces.com/contest/1712/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1712/submission/168101147",
+    "submissionId": 168101147,
+    "time": 93,
+    "memory": 1536000
+  },
+  {
+    "contestId": 1713,
+    "index": "B",
+    "name": "Optimal Reduction",
+    "rating": 1000,
+    "tags": [
+      "constructive algorithms",
+      "sortings"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1713-B-Optimal-Reduction",
+    "url": "https://codeforces.com/contest/1713/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1713/submission/167912407",
+    "submissionId": 167912407,
+    "time": 436,
+    "memory": 11161600
+  },
+  {
+    "contestId": 1713,
+    "index": "A",
+    "name": "Traveling Salesman Problem",
+    "rating": 800,
+    "tags": [
+      "geometry",
+      "greedy",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1713-A-Traveling-Salesman-Problem",
+    "url": "https://codeforces.com/contest/1713/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1713/submission/167910865",
+    "submissionId": 167910865,
+    "time": 218,
+    "memory": 3481600
+  },
+  {
+    "contestId": 1714,
+    "index": "A",
+    "name": "Everyone Loves to Sleep",
+    "rating": 900,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1714-A-Everyone-Loves-to-Sleep",
+    "url": "https://codeforces.com/contest/1714/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1714/submission/166610560",
+    "submissionId": 166610560,
+    "time": 109,
+    "memory": 2252800
+  },
+  {
+    "contestId": 1714,
+    "index": "C",
+    "name": "Minimum  Varied Number",
+    "rating": 800,
+    "tags": [
+      "greedy"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1714-C-Minimum-Varied-Number",
+    "url": "https://codeforces.com/contest/1714/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1714/submission/166551019",
+    "submissionId": 166551019,
+    "time": 109,
+    "memory": 2252800
+  },
+  {
+    "contestId": 1697,
+    "index": "A",
+    "name": "Parkway Walk",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1697-A-Parkway-Walk",
+    "url": "https://codeforces.com/contest/1697/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1697/submission/160286775",
+    "submissionId": 160286775,
+    "time": 108,
+    "memory": 2150400
+  },
+  {
+    "contestId": 1689,
+    "index": "B",
+    "name": "Mystic Permutation",
+    "rating": 900,
+    "tags": [
+      "data structures",
+      "greedy"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1689-B-Mystic-Permutation",
+    "url": "https://codeforces.com/contest/1689/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1689/submission/160125947",
+    "submissionId": 160125947,
+    "time": 109,
+    "memory": 1843200
+  },
+  {
+    "contestId": 1689,
+    "index": "A",
+    "name": "Lex String",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy",
+      "implementation",
+      "sortings",
+      "two pointers"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1689-A-Lex-String",
+    "url": "https://codeforces.com/contest/1689/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1689/submission/160098733",
+    "submissionId": 160098733,
+    "time": 140,
+    "memory": 7782400
+  },
+  {
+    "contestId": 1690,
+    "index": "D",
+    "name": "Black and White Stripe",
+    "rating": 1000,
+    "tags": [
+      "implementation",
+      "two pointers"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1690-D-Black-and-White-Stripe",
+    "url": "https://codeforces.com/contest/1690/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/1690/submission/159831586",
+    "submissionId": 159831586,
+    "time": 420,
+    "memory": 9216000
+  },
+  {
+    "contestId": 1690,
+    "index": "C",
+    "name": "Restoring the Duration of Tasks",
+    "rating": 800,
+    "tags": [
+      "data structures",
+      "greedy",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1690-C-Restoring-the-Duration-of-Tasks",
+    "url": "https://codeforces.com/contest/1690/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1690/submission/159804125",
+    "submissionId": 159804125,
+    "time": 826,
+    "memory": 29593600
+  },
+  {
+    "contestId": 1690,
+    "index": "B",
+    "name": "Array Decrements",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1690-B-Array-Decrements",
+    "url": "https://codeforces.com/contest/1690/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1690/submission/159771374",
+    "submissionId": 159771374,
+    "time": 545,
+    "memory": 11571200
+  },
+  {
+    "contestId": 1690,
+    "index": "A",
+    "name": "Print a Pedestal (Codeforces logo?)",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "greedy"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1690-A-Print-a-Pedestal-Codeforces-logo",
+    "url": "https://codeforces.com/contest/1690/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1690/submission/159741417",
+    "submissionId": 159741417,
+    "time": 296,
+    "memory": 6451200
+  },
+  {
+    "contestId": 1647,
+    "index": "A",
+    "name": "Madoka and Math Dad",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1647-A-Madoka-and-Math-Dad",
+    "url": "https://codeforces.com/contest/1647/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1647/submission/150078867",
+    "submissionId": 150078867,
+    "time": 139,
+    "memory": 2867200
+  },
+  {
+    "contestId": 1621,
+    "index": "A",
+    "name": "Stable Arrangement of Rooks",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1621-A-Stable-Arrangement-of-Rooks",
+    "url": "https://codeforces.com/contest/1621/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1621/submission/141523635",
+    "submissionId": 141523635,
+    "time": 280,
+    "memory": 9318400
+  },
+  {
+    "contestId": 1620,
+    "index": "D",
+    "name": "Exact Change",
+    "rating": 2000,
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "greedy"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1620-D-Exact-Change",
+    "url": "https://codeforces.com/contest/1620/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/1620/submission/141354881",
+    "submissionId": 141354881,
+    "time": 436,
+    "memory": 11776000
+  },
+  {
+    "contestId": 1620,
+    "index": "C",
+    "name": "BA-String",
+    "rating": 1800,
+    "tags": [
+      "brute force",
+      "dp",
+      "greedy",
+      "implementation",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1620-C-BA-String",
+    "url": "https://codeforces.com/contest/1620/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1620/submission/141208063",
+    "submissionId": 141208063,
+    "time": 326,
+    "memory": 14950400
+  },
+  {
+    "contestId": 1620,
+    "index": "B",
+    "name": "Triangles on a Rectangle",
+    "rating": 1000,
+    "tags": [
+      "geometry",
+      "greedy",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1620-B-Triangles-on-a-Rectangle",
+    "url": "https://codeforces.com/contest/1620/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1620/submission/140119490",
+    "submissionId": 140119490,
+    "time": 732,
+    "memory": 11776000
+  },
+  {
+    "contestId": 1620,
+    "index": "A",
+    "name": "Equal or Not Equal",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "dsu",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1620-A-Equal-or-Not-Equal",
+    "url": "https://codeforces.com/contest/1620/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/1620/submission/140118435",
+    "submissionId": 140118435,
+    "time": 264,
+    "memory": 7577600
+  },
+  {
+    "contestId": 1557,
+    "index": "B",
+    "name": "Moamen and k-subarrays",
+    "rating": 1100,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1557-B-Moamen-and-k-subarrays",
+    "url": "https://codeforces.com/contest/1557/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1557/submission/125663853",
+    "submissionId": 125663853,
+    "time": 436,
+    "memory": 36352000
+  },
+  {
+    "contestId": 282,
+    "index": "A",
+    "name": "Bit++",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "282-A-Bit",
+    "url": "https://codeforces.com/contest/282/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/282/submission/125574588",
+    "submissionId": 125574588,
+    "time": 124,
+    "memory": 20684800
+  },
+  {
+    "contestId": 1553,
+    "index": "D",
+    "name": "Backspace",
+    "rating": 1500,
+    "tags": [
+      "dp",
+      "greedy",
+      "strings",
+      "two pointers"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1553-D-Backspace",
+    "url": "https://codeforces.com/contest/1553/problem/D",
+    "submissionUrl": "https://codeforces.com/contest/1553/submission/125508856",
+    "submissionId": 125508856,
+    "time": 1871,
+    "memory": 29491200
+  },
+  {
+    "contestId": 1555,
+    "index": "B",
+    "name": "Two Tables",
+    "rating": 1300,
+    "tags": [
+      "brute force"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1555-B-Two-Tables",
+    "url": "https://codeforces.com/contest/1555/problem/B",
+    "submissionUrl": "https://codeforces.com/contest/1555/submission/125425772",
+    "submissionId": 125425772,
+    "time": 389,
+    "memory": 29593600
+  },
+  {
+    "contestId": 1555,
+    "index": "C",
+    "name": "Coin Rows",
+    "rating": 1300,
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "dp",
+      "implementation"
+    ],
+    "language": "PyPy 3",
+    "folderName": "1555-C-Coin-Rows",
+    "url": "https://codeforces.com/contest/1555/problem/C",
+    "submissionUrl": "https://codeforces.com/contest/1555/submission/125176150",
+    "submissionId": 125176150,
+    "time": 545,
+    "memory": 34201600
+  },
+  {
+    "contestId": 4,
+    "index": "A",
+    "name": "Watermelon",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "language": "PyPy 3",
+    "folderName": "4-A-Watermelon",
+    "url": "https://codeforces.com/contest/4/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/4/submission/125098571",
+    "submissionId": 125098571,
+    "time": 248,
+    "memory": 20172800
+  },
+  {
+    "contestId": 71,
+    "index": "A",
+    "name": "Way Too Long Words",
+    "rating": 800,
+    "tags": [
+      "strings"
+    ],
+    "language": "PyPy 3",
+    "folderName": "71-A-Way-Too-Long-Words",
+    "url": "https://codeforces.com/contest/71/problem/A",
+    "submissionUrl": "https://codeforces.com/contest/71/submission/125098168",
+    "submissionId": 125098168,
+    "time": 124,
+    "memory": 20172800
+  }
+]
